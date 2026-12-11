@@ -11,7 +11,7 @@ Write a simple program that reads two lines: a line of words and a line containi
 You should output exactly one line.
 
 Examples
-The lines that start with > represent the user input. Note that these symbols are not part of the input.
+The lines that start with : represent the user input.
 
 Example 1:
 
